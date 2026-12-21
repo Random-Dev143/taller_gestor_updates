@@ -1,11 +1,11 @@
 {
-    "version":  "0.2.1",
-    "notes":  "Lanzamiento v0.2.1",
-    "pub_date":  "2026-12-21T14:54:57Z",
+    "version":  "0.2.2",
+    "notes":  "Lanzamiento v0.2.2",
+    "pub_date":  "2026-12-21T15:23:13Z",
     "platforms":  {
                       "windows-x86_64":  {
-                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRY3NqM21oeEhZS2M2QXNNeHgzdXFtOHJycXp6WGZnaDdjc2ZjUHJiRXJkZWlxWktMRWM5UFlKWG12dWt0Zlp0anRpQ0FEdjdxeitJTHN1K3gzV2lkeHJsZzdYTGxGYncwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3ODY0ODY5CWZpbGU6R0lUYWxsZXJfMC4yLjFfeDY0LXNldHVwLmV4ZQowVlpybFdFbVB5LzExc05CNk5YWWdWbnMvRnpBYXhmV0VyTWx6c1BIbnBmOHZ0YVc5czJGckFwQzk5YXF6L3M0NkJuWlNKQlNjN2VSdThrWFlpMU9Cdz09Cg==",
-                                             "url":  "https://github.com/Random-Dev143/taller_gestor_updates/releases/download/v0.2.1/GITaller_0.2.1_x64-setup.exe"
+                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRY3NqM21oeEhZS1d5M1RYTHhrek5tNlJIMnJNalFKUEhNb1U0V0Z0MTJLK1RJVmNxcHVGZHRiNUVBb2lwS1QrK2g2L1BWQ1ptR3lKaVowbDVsd1ZabHVBK2xCa252SkE0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3ODY2NTcxCWZpbGU6R0lUYWxsZXJfMC4yLjJfeDY0LXNldHVwLmV4ZQpJZE15Uk5GaGlubXBzbDdyN1VUdkhrMllkUThUdkhUVDd6eElyQ1J0NFF2cTExTDRiTXNCR0phMXhtVVJCVVFXbnlaQy9LZCtNVTR4LzU5VWxnVzJCQT09Cg==",
+                                             "url":  "https://github.com/Random-Dev143/taller_gestor_updates/releases/download/v0.2.2/GITaller_0.2.2_x64-setup.exe"
                                          }
                   }
 }
